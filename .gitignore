@@ -1,0 +1,21 @@
+# Vivado generated directories
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Logs and temporary files
+*.jou
+*.log
+*.str
+*.backup
+*.tmp
+
+# Generated binaries
+*.bit
+*.dcp
+*.wdb
+*.vcd

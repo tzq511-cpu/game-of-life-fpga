@@ -1,0 +1,144 @@
+/*
+
+AMD Vivado v2025.1 (64-bit) [Major: 2025, Minor: 1]
+SW Build: 6140274 on Wed May 21 22:58:25 MDT 2025
+IP Build: 6138677 on Thu May 22 03:10:11 MDT 2025
+IP Build: 6138677 on Thu May 22 03:10:11 MDT 2025
+
+Process ID (PID): 26607
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Thu Dec 10 16:49:13 GMT 2026
+Time zone: 	Greenwich Mean Time (Europe/London)
+
+OS: Ubuntu
+OS Version: 7.0.0-48-generic
+OS Architecture: amd64
+Available processors (cores): 12
+LSB Release Description: DISTRIB_ID=Ubuntu
+
+Display: 0
+Screen size: 2560x1440
+Local screen bounds: x = 67, y = 32, width = 2493, height = 1408
+Screen resolution (DPI): 100
+Available screens: 1
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+OS font scaling: 100%
+Anti-Alias Enabled: false
+
+Java version: 	21.0.1 64-bit
+
+Java home: 	/opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/tps/lnx64/jre21.0.1_12
+Java executable: 	/opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/tps/lnx64/jre21.0.1_12/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.base/sun.security.action=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms812m, -Xmx6144m, -Xss10m, -Xrs]
+Java initial memory (-Xms): 	812 MB
+Java maximum memory (-Xmx):	 6 GB
+
+User name: 	tzq511
+User home directory: /home/userfs/t/tzq511
+User working directory: /home/userfs/t/tzq511/total_game_of_life
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1
+HDI_APPROOT: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado
+RDI_DATADIR: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/SharedData/data:/opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/data
+RDI_BINDIR: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/bin
+
+Vivado preferences file: /home/userfs/t/tzq511/.Xilinx/Vivado/2025.1/vivado.xml
+Vivado preferences directory: /home/userfs/t/tzq511/.Xilinx/Vivado/2025.1/
+Vivado layouts directory: /home/userfs/t/tzq511/.Xilinx/Vivado/2025.1/data/layouts
+PlanAhead jar file: 	/opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/lib/classes/planAhead.jar
+Vivado log file: 	/home/userfs/t/tzq511/total_game_of_life/vivado.log
+Vivado journal file: 	/home/userfs/t/tzq511/total_game_of_life/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-26607-cse169pc76
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+RDI_APPROOT: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado
+RDI_BASEROOT: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1
+RDI_BINROOT: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/bin
+RDI_BUILD: yes
+RDI_DATADIR: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/SharedData/data:/opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/data
+RDI_INSTALLROOT: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1
+RDI_INSTALLVER: Vivado
+RDI_JAVA_PLATFORM: 
+RDI_JAVA_VERSION: 21.0.1_12
+RDI_LIBDIR: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/lib/lnx64.o/Ubuntu:/opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/lib/lnx64.o
+RDI_OPT_EXT: .o
+RDI_PATCHROOT: 
+RDI_PLATFORM: lnx64
+RDI_PREPEND_PATH: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vitis/bin
+RDI_PROG: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/bin/unwrapped/lnx64.o/vivado
+RDI_SESSION_INFO: /home/userfs/t/tzq511/total_game_of_life:cse169pc76_1796921303_26514
+RDI_SHARED_DATA: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/SharedData/data
+RDI_TPS_ROOT: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/tps/lnx64
+RDI_USE_JDK21: True
+SHELL: /bin/bash
+XILINX_DSP: 
+XILINX_HLS: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vitis
+XILINX_PLANAHEAD: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado
+XILINX_SDK: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vitis
+XILINX_VITIS: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vitis
+XILINX_VIVADO: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado
+
+
+GUI allocated memory:	812 MB
+GUI max memory:		6,144 MB
+Engine allocated memory: 1,732 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// WARNING: HEventQueue.dispatchEvent() is taking  1001 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,732 MB. GUI used memory: 80 MB. Current time: 12/10/26, 4:49:14 PM GMT
+// WARNING: HEventQueue.dispatchEvent() is taking  1001 ms.
+selectList(PAResourceQtoS.SyntheticaGettingStartedView_RECENT_PROJECTS, "/home/userfs/t/tzq511/total_game_of_life/vivado/vivado.xpr", 0); // b.c (PAResourceQtoS.SyntheticaGettingStartedView_RECENT_PROJECTS)
+// Opening Vivado Project: /home/userfs/t/tzq511/total_game_of_life/vivado/vivado.xpr. Version: Vivado v2025.1 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 1,937 MB. GUI used memory: 77 MB. Current time: 12/10/26, 4:50:19 PM GMT
+// TclEventType: COMPOSITE_FILE_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 127 MB (+130329kb) [00:01:35]
+// [Engine Memory]: 2,003 MB (+1948707kb) [00:01:35]
+// WARNING: HEventQueue.dispatchEvent() is taking  4011 ms.
+// Tcl Message: open_project /home/userfs/t/tzq511/total_game_of_life/vivado/vivado.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vivado/data/ip'. 
+// [GUI Memory]: 149 MB (+16602kb) [00:01:36]
+// Project name: vivado; location: /home/userfs/t/tzq511/total_game_of_life/vivado; part: xc7z010clg400-1
+// Tcl Message: open_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:13 . Memory (MB): peak = 10047.578 ; gain = 181.875 ; free physical = 4903 ; free virtual = 16073 
+// Elapsed time: 14 seconds
+dismissDialog("Open Project"); // bk (Open Project Progress)
+// TclEventType: DG_GRAPH_GENERATED
+// [GUI Memory]: 163 MB (+6969kb) [00:01:44]
+// Tcl Message: update_compile_order -fileset sources_1 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,108 MB. GUI used memory: 84 MB. Current time: 12/10/26, 4:50:34 PM GMT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,087 MB. GUI used memory: 84 MB. Current time: 12/10/26, 5:20:34 PM GMT
+// [GUI Memory]: 176 MB (+5352kb) [00:54:03]
