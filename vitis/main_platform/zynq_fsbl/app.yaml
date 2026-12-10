@@ -1,0 +1,4 @@
+domain_path: /home/userfs/t/tzq511/total_game_of_life/vitis/main_platform/zynq_fsbl/zynq_fsbl_bsp
+app_src_dir: /opt/york/cs/net/xilinx_vivado-2025.1-x86_64-1/2025.1/Vitis/data/embeddedsw/lib/sw_apps/zynq_fsbl
+template: zynq_fsbl
+lang: c
